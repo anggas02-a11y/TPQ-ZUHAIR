@@ -1,0 +1,76 @@
+/* ===================================
+   PAGE HERO
+=================================== */
+
+.page-hero {
+    padding: 195px 0 70px;
+    background: #f5f9f8;
+}
+
+.page-hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.page-badge {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    margin-bottom: 20px;
+
+    background: #d9f7ed;
+    color: #008f68;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.page-hero h1 {
+    font-family: 'Lora', serif;
+
+    margin: 0 0 15px;
+
+    color: #17342e;
+
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.page-hero h1 span {
+    color: #008f68;
+}
+
+.page-hero p {
+    max-width: 850px;
+
+    margin-bottom: 20px;
+
+    color: #596b66;
+
+    line-height: 1.8;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #008f68;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    color: #9aa9a5;
+}
+
+.breadcrumb strong {
+    color: #344b45;
+}

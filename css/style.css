@@ -1,0 +1,172 @@
+/* ============================
+   RESET CSS
+============================ */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ============================
+   COLOR SYSTEM
+============================ */
+
+:root{
+    --primary: #10B981;
+    --primary-dark: #047857;
+    --primary-light: #D1FAE5;
+    --secondary: #FBBF24;
+    --white: #FFFFFF;
+    --background: #F8FAFC;
+    --text: #333333;
+}
+
+/* ============================
+   BODY
+============================ */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    padding-top: 95px;
+}
+
+/* ============================
+   LINK
+============================ */
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================
+   LIST
+============================ */
+
+ul{
+    list-style: none;
+}
+
+/* ============================
+   IMAGE
+============================ */
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.hero{
+
+    background: linear-gradient(
+        135deg,
+        #D1FAE5,
+        #FFFFFF
+    );
+
+    padding: 80px 8%;
+
+}
+
+.hero-container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+}
+
+.hero-text{
+
+    flex:1;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+/* ===================================
+   GLOBAL CONTAINER
+=================================== */
+
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===================================
+   SECTION
+=================================== */
+
+.section{
+    padding: 90px 8%;
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+
+.btn-primary,
+.btn-secondary{
+
+    display:inline-block;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+}
+
+.btn-secondary{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary-dark);
+
+    margin-left:15px;
+
+}
+
+.btn-secondary:hover{
+
+    background:var(--primary-light);
+
+}

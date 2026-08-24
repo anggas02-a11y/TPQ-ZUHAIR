@@ -1,0 +1,290 @@
+/* ===================================
+   KEPENGURUSAN
+=================================== */
+
+.organization {
+    padding: 80px 0;
+    background: #f8fbfa;
+}
+
+
+/* ===================================
+   ORGANIZATION LEVEL
+=================================== */
+
+.organization-level {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+    position: relative;
+}
+
+
+/* ===================================
+   ORGANIZATION CARD
+=================================== */
+
+.organization-card {
+    width: 280px;
+    padding: 30px 25px;
+    background: #ffffff;
+    border: 1px solid #dceee9;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 80, 65, 0.08);
+    transition: 0.3s ease;
+}
+
+.organization-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 80, 65, 0.12);
+}
+
+
+/* ===================================
+   ICON
+=================================== */
+
+.organization-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e2f7f1;
+    color: #008f72;
+
+    font-size: 25px;
+}
+
+
+/* ===================================
+   ROLE
+=================================== */
+
+.organization-role {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #008f72;
+}
+
+
+/* ===================================
+   NAME / POSITION
+=================================== */
+
+.organization-card h3 {
+    margin: 0;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    color: #173b36;
+}
+
+
+.organization-card p {
+    margin-top: 10px;
+
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* ===================================
+   MAIN CARD
+=================================== */
+
+.main-card {
+    border-top: 4px solid #00a982;
+}
+
+
+/* ===================================
+   WIDE CARD
+=================================== */
+
+.wide-card {
+    width: 380px;
+}
+
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 768px) {
+
+    .organization {
+        padding: 60px 20px;
+    }
+
+    .organization-level {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .organization-card,
+    .wide-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+}
+
+/* ===================================
+   GARIS STRUKTUR ORGANISASI
+=================================== */
+
+/* Garis vertikal dari Pelindung */
+.organization-level:first-of-type::after {
+    content: "";
+    display: block;
+
+    width: 2px;
+    height: 35px;
+
+    background: #b9ddd4;
+
+    position: absolute;
+
+    left: 50%;
+    bottom: -35px;
+
+    transform: translateX(-50%);
+}
+
+
+/* Garis vertikal sebelum level berikutnya */
+.organization-level:not(:first-of-type)::before {
+    content: "";
+    display: block;
+
+    width: 2px;
+    height: 35px;
+
+    background: #b9ddd4;
+
+    position: absolute;
+
+    left: 50%;
+    top: -35px;
+
+    transform: translateX(-50%);
+}
+
+
+/* Garis horizontal untuk kelompok kartu */
+.organization-level:nth-of-type(3)::after {
+    content: "";
+
+    position: absolute;
+
+    top: -18px;
+    left: 20%;
+    right: 20%;
+
+    height: 2px;
+
+    background: #b9ddd4;
+}
+
+
+/* Hilangkan garis pada tampilan HP */
+@media (max-width: 768px) {
+
+    .organization-level::before,
+    .organization-level::after {
+        display: none;
+    }
+
+}
+
+/* ===================================
+   DAFTAR PEMBANTU USTADZ
+=================================== */
+
+.staff-list {
+    margin: 18px auto 0;
+    padding-left: 30px;
+
+    text-align: left;
+
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+
+    list-style-type: decimal !important;
+}
+
+.staff-list li {
+    display: list-item !important;
+    padding-left: 5px;
+}
+
+/* ===================================
+   KARTU TENAGA PENDIDIK
+=================================== */
+
+.wide-card {
+    width: 420px;
+}
+
+.wide-card .organization-icon {
+    background: #e8f6f2;
+}
+
+
+/* Daftar nama tenaga pendidik */
+
+.wide-card .staff-list {
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+
+/* Jarak antar nama */
+
+.wide-card .staff-list li {
+    margin-bottom: 4px;
+}
+
+
+/* ===================================
+   PEMBATAS ANTAR BAGIAN
+=================================== */
+
+.organization-level + .organization-level {
+    margin-top: 55px;
+}
+
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+
+    .wide-card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+}
+
+.organization .section-header h2 {
+    font-family: 'Lora', serif;
+    font-weight: 500;
+}

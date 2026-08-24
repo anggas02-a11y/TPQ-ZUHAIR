@@ -1,0 +1,47 @@
+/* ===================================
+   CTA
+=================================== */
+
+.cta{
+
+    padding:100px 8%;
+
+    background:linear-gradient(135deg,#059669,#10B981);
+
+    color:#fff;
+
+    text-align:center;
+
+}
+
+.cta h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.cta p{
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+.cta-button{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
